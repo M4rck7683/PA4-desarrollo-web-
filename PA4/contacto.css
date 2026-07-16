@@ -1,0 +1,366 @@
+/* Reinicio básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+/* Fuente general */
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: #fb9714ef;
+}
+
+/* Menú fijo */
+.menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    
+
+   /* Barra principal */
+background: linear-gradient(
+    to bottom,
+    #fdfdfde8,
+    #000000fb
+);
+
+   display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #ffffff; /* O el color exacto de tu barra superior */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Una sombra sutil abajo */
+    
+    /* Aseguramos que nada se desborde ni se duplique */
+    height: 100px; 
+    overflow: hidden;
+    position: relative;
+    z-index: 9999;
+    
+/* Contenedor de la búsqueda (separa la lupa del logo) */
+.search-container {
+    margin-left: 20px; /* Distancia respecto al logo */
+    margin-right: auto; /* Empuja el menú <nav> por completo hacia la derecha */
+}
+
+/* Estilo del botón circular blanco */
+.search-btn {
+    width: 35px;
+    height: 35px;
+    background-color: #ffffff; /* Fondo blanco */
+    border: none;
+    border-radius: 50%; /* Lo hace perfectamente circular */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Estilo del icono SVG dentro del botón */
+.search-btn svg {
+    width: 18px;
+    height: 18px;
+    color: #333333; /* Color gris oscuro/negro para la lupa */
+}
+
+/* Efecto hover al pasar el mouse por la lupa */
+.search-btn:hover {
+    transform: scale(1.08);
+    background-color: #f0f0f0; /* Se oscurece un poquito al pasar el cursor */
+}
+
+/* * Logo * */
+
+   .logo img {
+    width: 125px;
+    height: 100px;
+    border-radius: 20%;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* Al pasar el mouse, solo gira y aumenta un poquito de tamaño de forma fluida */
+.logo img:hover {
+    transform: rotate(10deg) scale(1.1);
+    /* ¡Eliminamos 'size: 450px;' de aquí porque rompía el diseño! */
+}
+
+
+/* Lista de enlaces */
+.menu-links{
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+/* Botones */
+.menu-links a{
+    text-decoration: none;
+    color: rgb(249, 243, 235);
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 12px 20px;
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.menu-links a:hover{
+   background: rgb(94, 74, 39);
+    color: #efefef;
+
+    transform: scale(1.12);
+
+
+    box-shadow: 0 0 15px rgb(0, 0, 0);
+}
+
+/* Contenido de prueba */
+.contenido{
+    margin-top: 120px;
+    padding: 40px;
+}
+
+.contenido h1{
+    margin-bottom: 15px;
+}
+}
+#pie a{
+    margin: 0 10px;
+}
+
+/* CSS DE CONTACTO */
+
+  .contacto-seccion {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 2 20px;
+    font-family: Arial;
+    text-align: center;
+}
+
+/* --- PARTE SUPERIOR (Anuncio) --- */
+.anuncio-container {
+    margin-bottom: 100px;
+}
+
+.anuncio-titulo {
+    text-align: left;
+    font-size: 25px;
+    font-weight: bold;
+    color: #0e0808;
+    margin-bottom: 10px;
+}
+
+.anuncio-caja {
+   border: 2px solid #555;
+    border-radius: 35px;
+    background-color: #414141;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+    /* 1. Opción recomendada: Aumenta el colchón de espacio arriba y abajo */
+    padding: 60px 40px; 
+
+    /* 2. Opción extra: Si quieres forzar a que tenga un alto mínimo sí o sí */
+    min-height: 150px; 
+    
+    /* Centra el texto verticalmente si usas un alto fijo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.anuncio-caja p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #ffffff;
+    margin: 0;
+}
+
+.btn-inscribete {
+    background-color: #bababa;
+    border: 2px solid #141313;
+    color: #ffffff;
+    border: none;
+    padding: 10px 60px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 7px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-inscribete:hover {
+    background-color: #000000d8;
+}
+
+.anuncio-subtexto {
+    font-size: 13px;
+    background-color: #000000;
+    color: #ffffff;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Indicador de flecha */
+.flecha-indicador {
+    font-size: 28px;
+    color: #050505;
+    margin: 15px 0;
+}
+
+/* --- PARTE INFERIOR (Caja marron de Formulario y Redes) --- */
+.formulario-gris-container {
+    background-color: #a19285d8; 
+    border: 2px solid #141313;
+    border-radius: 25px; /* Bordes redondeados idénticos */
+    padding: 40px;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    gap: 40px;
+}
+
+/* Columnas */
+.col-suscripcion {
+    flex: 1;
+}
+
+.col-redes {
+    flex: 2;
+    border-left: 1px solid rgba(255, 255, 255, 0.85);
+    padding-left: 40px;
+}
+
+.titulo-formulario {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 0 0;
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+}
+
+.subtitulo-formulario {
+    font-size: 14px;
+    font-weight: bold;
+    color: #fcfcfc;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* Formulario e Inputs */
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grupo-input label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.grupo-input input {
+    padding: 10px 20px;
+    border-radius: 30px; /* Inputs redondeados de la maqueta */
+    border: 2px solid #8C8577;
+    font-size: 16px;
+    outline: none;
+}
+
+.btn-enviar {
+    background-color: #e0d7c6;
+    color: #1f1f1f;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: #765c5c9f;
+}
+
+/* Redes Sociales (Lado Derecho) */
+.lista-redes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.lista-redes li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Burbujas redondeadas para simular los iconos de la maqueta ("LO", "GO") */
+.icono-red {
+    background-color: #000000;
+    color: #ffffff;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.lista-redes a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: underline 0.2s;
+}
+
+.lista-redes a:hover {
+    text-decoration: underline;
+}
+
+
+#pie{
+    height: 50px;
+    padding: 50px 0;
+    background: linear-gradient(
+    to bottom,
+    #767676c5,
+    #fff8f8e8
+    );
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    bottom: 0;
+    left: 0;
+}
+
+#pie a{
+    margin: 0 10px;
+}
